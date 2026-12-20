@@ -16,7 +16,4 @@ Yo! I'm Ankush. I tell computers what to do, and they still don't listen.
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
 
----
-[![](https://komarev.com/ghpvc/?username=ankushXraj&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
